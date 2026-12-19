@@ -43,4 +43,6 @@ Top Page
 
 [Gemini Enterprise 本番想定 試験仕様書（無料AI 事前OFF版）](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-TestSpec-FreeAI-OFF.html)
 
+[Gemini Enterprise 追加手順書（エージェント設定・GWSデータ連携・課金境界）](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-GWS-DataAndAgent-Setup.html)
+
 
