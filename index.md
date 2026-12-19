@@ -39,3 +39,8 @@ Top Page
 
 [Gemini Enterprise GWSアクセス制御・遮断検証（Phase 2）](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-GWS-Setup.html)
 
+[Gemini Enterprise 本番想定 試験仕様書（無料AI ON維持版）](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-TestSpec-FreeAI-ON.html)
+
+[Gemini Enterprise 本番想定 試験仕様書（無料AI 事前OFF版）](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-TestSpec-FreeAI-OFF.html)
+
+

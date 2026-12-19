@@ -353,4 +353,6 @@ Google ドライブ等のデータストア連携を行う際は、次の2点を
 
 ## 関連リンク
 - [Phase 1：GCP基盤構築編](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-GCP-Setup.html)
+- [本番想定 試験仕様書（無料AI ON維持版）](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-TestSpec-FreeAI-ON.html)
+- [本番想定 試験仕様書（無料AI 事前OFF版）](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-TestSpec-FreeAI-OFF.html)
 
