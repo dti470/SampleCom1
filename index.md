@@ -36,3 +36,6 @@ Top Page
 [Entra Connect PostOfficeBox Sync](https://dti470.github.io/SampleCom1/SubPages1/PostOfficeBoxSync.html)
 
 [Gemini Enterprise GCP環境構築（従量課金PoC）](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-GCP-Setup.html)
+
+[Gemini Enterprise GWSアクセス制御・遮断検証（Phase 2）](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-GWS-Setup.html)
+

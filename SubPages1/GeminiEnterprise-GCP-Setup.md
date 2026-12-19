@@ -510,3 +510,9 @@ GitHub Pages は公開されるため、一度公開した画像は Git 履歴�
 - [ ] `git diff` / `git status` で、意図しないファイル（ローカルメモ、元画像のマスキング前データ）が含まれていない
 - [ ] GitHub Pages 上で、すべての画像が表示される（リンク切れがない）
 
+
+---
+
+## 関連リンク
+- [Phase 2：GWS側アクセス制御設定・CAA確認・実機遮断検証編](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-GWS-Setup.html)
+
