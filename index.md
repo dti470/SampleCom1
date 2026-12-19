@@ -34,3 +34,5 @@ Top Page
 [GCDS 5.0.45 画像一覧](https://dti470.github.io/SampleCom1/SubPages1/GCDS5.0.45.html)
 
 [Entra Connect PostOfficeBox Sync](https://dti470.github.io/SampleCom1/SubPages1/PostOfficeBoxSync.html)
+
+[Gemini Enterprise GCP環境構築（従量課金PoC）](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-GCP-Setup.html)
