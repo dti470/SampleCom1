@@ -35,14 +35,10 @@ Top Page
 
 [Entra Connect PostOfficeBox Sync](https://dti470.github.io/SampleCom1/SubPages1/PostOfficeBoxSync.html)
 
-[Gemini Enterprise GCP環境構築（従量課金PoC）](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-GCP-Setup.html)
+[Gemini Enterprise 構築・GWS連携・クリーンアップ手順書（従量課金PoC）](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-Setup-Guide.html)
 
-[Gemini Enterprise GWSアクセス制御・遮断検証（Phase 2）](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-GWS-Setup.html)
+[Gemini Enterprise 契約方式・課金境界・開発ツール解説](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-Pricing-And-Tools.html)
 
-[Gemini Enterprise 本番想定 試験仕様書（無料AI ON維持版）](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-TestSpec-FreeAI-ON.html)
-
-[Gemini Enterprise 本番想定 試験仕様書（無料AI 事前OFF版）](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-TestSpec-FreeAI-OFF.html)
-
-[Gemini Enterprise 追加手順書（エージェント設定・GWSデータ連携・課金境界）](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-GWS-DataAndAgent-Setup.html)
+[Gemini Enterprise 構成検証 試験仕様書](https://dti470.github.io/SampleCom1/SubPages1/GeminiEnterprise-TestSpec.html)
 
 
